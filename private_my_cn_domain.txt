@@ -35,7 +35,6 @@
 +.kimi.com
 +.minimaxi.com
 +.modelscope.cn
-+.opencode.ai
 
 #阿里云相关
 
