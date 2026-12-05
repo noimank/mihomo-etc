@@ -19,6 +19,10 @@ https://cdn.jsdelivr.net/gh/noimank/mihomo-etc@main/router-openclash.ini
 https://cdn.jsdelivr.net/gh/noimank/mihomo-etc@main/private_my_cn_domain.mrs
 ```
 
+# mihomo 下载地址
+
+https://github.com/vernesong/mihomo
+
 
 
 
